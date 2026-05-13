@@ -1,0 +1,23 @@
+{
+  "name": "@963x-protocol/contracts",
+  "version": "1.0.0",
+  "description": "963X Protocol smart contracts — production-deployed on Arbitrum One",
+  "license": "MIT",
+  "homepage": "https://963x.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/963X-Protocol/contracts"
+  },
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "dotenv": "^16.3.1"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
